@@ -1,12 +1,12 @@
 # Portfolio Clément Cathala — React / Vite
 
-> **Version 3.5.0 — Recruiter Edition / Production Ready**
+> **Version 3.6.0 — Portfolio Intelligence**
 
 Portfolio professionnel de **Clément Cathala**, développeur web / full-stack en formation, orienté **Python, Django, React et React Native**.
 
-## Objectif de la V3.5
+## Objectif de la V3.6
 
-La V3.5 conserve l'identité visuelle et les fonctionnalités validées de la V3.4 et renforce surtout la lisibilité pour un recruteur :
+La V3.6 conserve l’identité visuelle et les fonctionnalités de la V3.5. Elle présente la première release publique de Portfolio Intelligence et conserve les axes de présentation existants :
 
 - études de projets plus explicites ;
 - galerie de captures et lightbox clavier ;
@@ -27,9 +27,16 @@ Python, Django, Bootstrap, JavaScript/AJAX, Stripe.
 
 React Native, Expo, TypeScript, Axios, OpenWeatherMap, AsyncStorage.
 
-### Portfolio Intelligence v2.6
+### Portfolio Intelligence v3.0.54.1
 
-Python, PySide6, analyse de portefeuille, reporting Excel/PDF.
+Python, PySide6, analyse de portefeuille, risque quantitatif, simulations Monte Carlo et reporting Excel/PDF. Publication officielle du 20 décembre 2026.
+
+- [Dépôt public](https://github.com/clems-dev-maker/Portfolio-Intelligence)
+- [Release v3.0.54.1](https://github.com/clems-dev-maker/Portfolio-Intelligence/releases/tag/v3.0.54.1)
+- [CI finale](https://github.com/clems-dev-maker/Portfolio-Intelligence/actions/runs/50615784071) : 352 tests × 12 configurations, soit 4 224 exécutions réussies, sans échec ni test ignoré lors de cette CI.
+- Les trois nouveaux visuels sont des pages du rapport PDF de démonstration du 19 décembre 2026 (pages 1, 3 et 6), toutes marquées « MODE DEMONSTRATION - DONNEES FICTIVES ». Les anciennes images v2.6 ont été retirées de cette version ; aucun rapport brut ni donnée privée n’est ajouté. Ce retrait ne supprime pas les fichiers de l’historique Git ou des anciens déploiements.
+
+La qualification technique ne constitue pas une certification financière indépendante ni une garantie absolue de confidentialité.
 
 Les descriptions, fonctionnalités et captures sont alignées sur les projets présentés dans les dépôts GitHub associés.
 

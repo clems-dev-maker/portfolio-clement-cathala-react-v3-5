@@ -5,6 +5,56 @@ import "./styles.css";
 
 const projects = [
   {
+    id: "portfolio",
+    title: "Portfolio Intelligence v3.0.54.1",
+    eyebrow: "Python · Desktop · Data",
+    description:
+      "Application desktop d’analyse de portefeuille, de performance et de risque quantitatif, avec simulations Monte Carlo et rapports Excel/PDF.",
+    stack: ["Python", "PySide6", "pandas", "NumPy", "pytest", "GitHub Actions"],
+    architecture: ["Imports", "Moteurs d’analyse", "Dashboard", "Excel / PDF"],
+    github: "https://github.com/clems-dev-maker/Portfolio-Intelligence",
+    release: "https://github.com/clems-dev-maker/Portfolio-Intelligence/releases/tag/v3.0.54.1",
+    ci: "https://github.com/clems-dev-maker/Portfolio-Intelligence/actions/runs/50615784071",
+    releaseDate: "20 décembre 2026",
+    accent: "data",
+    category: "python",
+    facts: [{ value: "352", label: "Tests automatisés" }, { value: "4 224", label: "Exécutions réussies" }, { value: "12/12", label: "Jobs CI validés" }],
+    galleryNote: "Extraits d’un rapport PDF de démonstration v3.0.54.1 — données fictives uniquement.",
+    screenshots: [
+      { src: "/projects/portfolio/demo-page-1.webp", label: "Synthèse", width: 1034, height: 1462 },
+      { src: "/projects/portfolio/demo-page-3.webp", label: "Allocations", width: 1034, height: 1462 },
+      { src: "/projects/portfolio/demo-page-6.webp", label: "Monte Carlo", width: 1034, height: 1462 }
+    ],
+    context:
+      "Application Python/PySide6 développée pour analyser des portefeuilles, mesurer les performances et les risques, puis produire des rapports reproductibles. Première publication officielle le 20 décembre 2026 après qualification technique, revue documentaire et contrôles de confidentialité.",
+    details: [
+      "Imports et rapprochement des positions",
+      "Dashboard desktop PySide6 et analyse de performance",
+      "Allocations, expositions et look-through ETF selon les données disponibles",
+      "Analyse des risques, stress tests et simulations Monte Carlo conditionnelles",
+      "Rapports Excel et PDF issus de la même chaîne d’analyse",
+      "Génération de jeux de démonstration entièrement fictifs et séparation des sorties privées"
+    ],
+    challenges: [
+      "Transformer des imports hétérogènes en indicateurs exploitables et documenter les hypothèses de calcul.",
+      "Faire évoluer une architecture modulaire sans modifier involontairement les résultats financiers.",
+      "Identifier les risques de divulgation indirecte au-delà des contrôles automatisés, puis préparer une publication source maîtrisée."
+    ],
+    solutions: [
+      "Séparer les imports, les moteurs d’analyse, l’interface et la génération des rapports.",
+      "Écrire des tests automatisés et des tests de non-régression, comparer les rapports sur des jeux fictifs et valider une matrice CI multiplateforme.",
+      "Séparer configurations et données privées des démonstrations, remplacer les fixtures historiques par des données synthétiques, compléter les audits automatisés par une revue humaine et vérifier le manifeste de l’archive."
+    ],
+    qualification: [
+      "352 tests réussis sur chacune des 12 configurations (Windows, Linux et macOS × Python 3.11, 3.12, 3.13 et 3.14), soit 4 224 exécutions. Aucun échec ni test ignoré lors de la CI finale.",
+      "Génération des rapports de démonstration validée. Vérification des dépendances : aucune incompatibilité ni vulnérabilité connue détectée lors de la qualification finale.",
+      "Archive source de 151 fichiers comparée au commit qualifié ; contrôle CRC, manifeste et empreinte SHA-256 du téléchargement public vérifiés. Audit automatisé sans signal détecté et revue humaine."
+    ],
+    limitation: "Qualification limitée au périmètre et aux environnements testés : elle ne constitue ni une certification financière indépendante, ni une garantie absolue de sécurité ou de confidentialité.",
+    skills: ["Python", "PySide6", "Analyse de données", "Architecture modulaire", "pytest", "CI multiplateforme", "Revue de code", "Confidentialité", "Documentation"],
+    result: "Une application desktop publiée et documentée, accompagnée de preuves de qualification reproductibles et de démonstrations exclusivement synthétiques."
+  },
+  {
     id: "ecommerce",
     title: "E-Commerce Django",
     eyebrow: "Web · Backend · Paiement",
@@ -83,54 +133,14 @@ const projects = [
     ],
     skills: ["React Native", "TypeScript", "API REST", "Géolocalisation", "Stockage local"],
     result: "Une application mobile structurée autour d'un service météo, avec persistance locale et plusieurs parcours utilisateur."
-  },
-  {
-    id: "portfolio",
-    title: "Portfolio Intelligence v2.6",
-    eyebrow: "Python · Desktop · Analytics",
-    description:
-      "Application desktop PySide6 orientée analyse et reporting de portefeuille, avec génération simultanée de rapports Excel et PDF.",
-    stack: ["Python", "PySide6", "Excel", "PDF", "Risk", "Look-through"],
-    architecture: ["Imports", "Analyse", "Dashboard", "Excel / PDF"],
-    github: "https://github.com/clems-dev-maker/portfolio_v2_6",
-    accent: "data",
-    category: "python",
-    facts: [{ value: "PySide6", label: "Desktop" }, { value: "Excel + PDF", label: "Reporting" }, { value: "Risk", label: "Analyse" }],
-    screenshots: [
-      { src: "/projects/portfolio/dashboard.webp", label: "Dashboard", width: 1905, height: 1003 },
-      { src: "/projects/portfolio/excel.webp", label: "Rapport Excel", width: 1890, height: 978 },
-      { src: "/projects/portfolio/pdf.webp", label: "Rapport PDF", width: 1878, height: 778 }
-    ],
-    context:
-      "Application desktop dédiée à l'analyse et au reporting de portefeuille, avec un dashboard PySide6 et des exports Excel/PDF.",
-    details: [
-      "Dashboard desktop PySide6",
-      "Analyse de performance",
-      "Analyse du risque",
-      "Allocations et look-through",
-      "Stress tests",
-      "Génération de rapports Excel et PDF"
-    ],
-    challenges: [
-      "Transformer des imports de transactions et de valeur nette en indicateurs exploitables.",
-      "Organiser plusieurs modules d'analyse dans une interface desktop cohérente.",
-      "Produire des sorties Excel et PDF lisibles à partir d'une même analyse."
-    ],
-    solutions: [
-      "Séparation des responsabilités entre import, analyse, dashboard et reporting.",
-      "Structuration des modules Analytics, Performance, Risk et Look-through.",
-      "Génération coordonnée des rapports Excel et PDF depuis le dashboard."
-    ],
-    skills: ["Python", "PySide6", "Data analysis", "Reporting", "Architecture modulaire"],
-    result: "Une chaîne d'analyse complète allant des imports jusqu'aux rapports Excel et PDF générés depuis le dashboard."
   }
 ];
 
 const skills = [
   { group: "Frontend", items: ["HTML5", "CSS3", "JavaScript", "React", "React Native", "TypeScript", "Bootstrap"] },
   { group: "Backend", items: ["Python", "Django", "API REST"] },
-  { group: "Outils", items: ["Git", "GitHub", "VS Code", "Vite", "Axios"] },
-  { group: "En formation", items: ["PHP", "Tests", "Déploiement", "UML"] }
+  { group: "Outils & qualité", items: ["Git", "GitHub", "VS Code", "Vite", "Axios", "pytest", "GitHub Actions", "Tests de non-régression", "Audit de code"] },
+  { group: "En formation", items: ["PHP", "Déploiement", "UML"] }
 ];
 
 const capabilities = [
@@ -155,8 +165,8 @@ const capabilities = [
   {
     title: "Projet & qualité",
     kicker: "DE BOUT EN BOUT",
-    description: "Structurer un projet, documenter les choix techniques et vérifier les parcours avant la mise en ligne.",
-    items: ["Git / GitHub", "Tests", "Documentation", "Build", "Déploiement"]
+    description: "Structurer un projet, tester sa non-régression, auditer les risques de confidentialité et documenter sa qualification avant publication.",
+    items: ["Git / GitHub", "pytest", "GitHub Actions", "Revue de code", "Documentation", "Déploiement"]
   }
 ];
 
@@ -493,7 +503,7 @@ function App() {
           ) : (
             <div className="project-grid">
             {visibleProjects.map((project, index) => (
-              <article className={`project-card reveal accent-${project.accent}`} key={project.id}>
+              <article className={`project-card reveal accent-${project.accent}${project.release ? " featured-project" : ""}`} key={project.id}>
                 <div className="project-visual">
                   <div className="visual-top"><span>{String(index + 1).padStart(2, "0")}</span><span>{project.eyebrow}</span></div>
                   <div className="visual-title">{project.title}</div>
@@ -502,7 +512,7 @@ function App() {
                   </div>
                 </div>
                 <div className="project-content">
-                  <div className="project-gallery">
+                  <div className={`project-gallery${project.galleryNote ? " report-gallery" : ""}`}>
                     {project.screenshots.map((shot) => (
                       <button className="shot-thumb" key={shot.src} onClick={() => openShot(shot, project)} aria-label={`Agrandir ${shot.label} — ${project.title}`}>
                         <img src={shot.src} alt={`${shot.label} — ${project.title}`} width={shot.width} height={shot.height} loading="lazy" decoding="async" />
@@ -510,7 +520,9 @@ function App() {
                       </button>
                     ))}
                   </div>
+                  {project.galleryNote && <p className="gallery-note">{project.galleryNote}</p>}
                   <div className="project-eyebrow">{project.eyebrow}</div>
+                  {project.release && <div className="release-status">Publication officielle · {project.releaseDate}</div>}
                   <h3>{project.title}</h3>
                   <p>{project.description}</p>
                   <div className="tags">{project.stack.map(tag => <span key={tag}>{tag}</span>)}</div>
@@ -521,6 +533,7 @@ function App() {
                   <div className="project-actions">
                     <button className="text-button" onClick={() => setSelected(project)}>Étude du projet <Icon name="arrow" /></button>
                     <a className="icon-link" href={project.github} target="_blank" rel="noopener noreferrer" aria-label={`Voir ${project.title} sur GitHub`}>GitHub <Icon name="external" /></a>
+                    {project.release && <a className="icon-link release-link" href={project.release} target="_blank" rel="noopener noreferrer" aria-label={`Voir la release officielle ${project.title}`}>Release <Icon name="external" /></a>}
                   </div>
                 </div>
               </article>
@@ -689,6 +702,15 @@ function App() {
             <h2 id="case-title">{selected.title}</h2>
             <p className="case-context">{selected.context}</p>
             <div className="case-facts">{selected.facts.map(fact => <div key={fact.label}><span>{fact.label}</span><strong>{fact.value}</strong></div>)}</div>
+            {selected.qualification && <div className="case-block qualification-block">
+              <h4>Qualification technique et confidentialité</h4>
+              <ul>{selected.qualification.map(item => <li key={item}>{item}</li>)}</ul>
+              <p className="qualification-limit">{selected.limitation}</p>
+              <div className="case-evidence">
+                <a className="button secondary" href={selected.ci} target="_blank" rel="noopener noreferrer">Voir la CI finale <Icon name="external" /></a>
+                <a className="button primary" href={selected.release} target="_blank" rel="noopener noreferrer">Release officielle <Icon name="external" /></a>
+              </div>
+            </div>}
             <div className="case-block"><h4>Fonctionnalités</h4><ul>{selected.details.map(detail => <li key={detail}>{detail}</li>)}</ul></div>
             <div className="case-block"><h4>Architecture simplifiée</h4><div className="case-architecture">{selected.architecture.map((item, i) => <span key={item}>{item}{i < selected.architecture.length - 1 && <b>→</b>}</span>)}</div></div>
             <div className="case-block"><h4>Technologies</h4><div className="tags">{selected.stack.map(tag => <span key={tag}>{tag}</span>)}</div></div>
@@ -698,7 +720,8 @@ function App() {
             </div>
             <div className="case-block"><h4>Compétences mobilisées</h4><div className="tags">{selected.skills.map(tag => <span key={tag}>{tag}</span>)}</div></div>
             <div className="case-result"><span>CE QUE LE PROJET DÉMONTRE</span><strong>{selected.result}</strong></div>
-            <div className="case-gallery">{selected.screenshots.map(shot => <button className="case-shot" key={shot.src} onClick={() => openShot(shot, selected)}><img src={shot.src} alt={`${shot.label} — ${selected.title}`} width={shot.width} height={shot.height} loading="lazy" decoding="async" /><span>{shot.label}</span></button>)}</div>
+            {selected.galleryNote && <p className="case-gallery-note">{selected.galleryNote}</p>}
+            <div className={`case-gallery${selected.galleryNote ? " report-gallery" : ""}`}>{selected.screenshots.map(shot => <button className="case-shot" key={shot.src} onClick={() => openShot(shot, selected)}><img src={shot.src} alt={`${shot.label} — ${selected.title}`} width={shot.width} height={shot.height} loading="lazy" decoding="async" /><span>{shot.label}</span></button>)}</div>
             <div className="case-takeaway"><span>FOCUS TECHNIQUE</span><strong>{selected.facts.map(f => f.value).join(" · ")}</strong><p>Une présentation volontairement centrée sur les choix techniques et les fonctionnalités réellement présentes dans le projet.</p></div>
             <a className="button primary modal-link" href={selected.github} target="_blank" rel="noopener noreferrer">Voir le dépôt GitHub <Icon name="external" /></a>
           </div>
