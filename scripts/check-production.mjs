@@ -25,7 +25,7 @@ for (const relative of required) {
 }
 
 const pkg = JSON.parse(fs.readFileSync(path.join(root, "package.json"), "utf8"));
-if (pkg.version !== "3.5.0") {
+if (pkg.version !== "3.6.0") {
   failures.push(`Version package.json inattendue : ${pkg.version}`);
 }
 
@@ -58,5 +58,5 @@ if (failures.length) {
   process.exit(1);
 }
 
-console.log("✅ Contrôle production V3.5 réussi.");
+console.log("✅ Contrôle production V3.6 réussi.");
 warnings.forEach((x) => console.log(`ℹ️ ${x}`));
